@@ -1,0 +1,24 @@
+
+{
+  "name": "team-grid-goals",
+  "version": "1.0.0",
+  "description": "Professional goal and task management system with employee and manager workflows.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "react",
+    "goals",
+    "management",
+    "kpi",
+    "tracking"
+  ],
+  "author": "Paras Bhujwala",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  }
+}
